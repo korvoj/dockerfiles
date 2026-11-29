@@ -16,6 +16,11 @@
   ],
   "packageRules": [
     {
+      "matchDatasources": ["docker"],
+      "matchUpdateTypes": ["digest"],
+      "automerge": true
+    },
+    {
       "matchPackageNames": ["jupyter/r-notebook"],
       "versioning": "regex:^notebook-?(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)?$"
     },
