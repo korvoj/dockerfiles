@@ -18,7 +18,15 @@
     {
       "matchDatasources": ["docker"],
       "matchUpdateTypes": ["digest"],
-      "automerge": true
+      "automerge": true,
+      "requiredStatusChecks": null
+    },
+    {
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["netboxcommunity/netbox"],
+      "matchUpdateTypes": ["patch"],
+      "automerge": true,
+      "requiredStatusChecks": null
     },
     {
       "matchPackageNames": ["jupyter/r-notebook"],
