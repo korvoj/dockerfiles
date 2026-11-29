@@ -1,4 +1,4 @@
-FROM quay.io/jupyter/minimal-notebook:python-3.13.18@sha256:19cdbdf0df1db24ce216de6d5d3612194f6d7b802d45c73f180dfc851e50d51f
+FROM quay.io/jupyter/minimal-notebook:python-3.13.18@sha256:3155a852274e642799e2ce9b51b779cb5ba20f6b1b0bc21e909cb8148f9659e2
 LABEL IMAGE_NAME="minimal-notebook"
 
 # renovate: datasource=pypi depName=nbgitpuller versioning=pep440
