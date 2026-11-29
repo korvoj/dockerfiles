@@ -8,7 +8,9 @@
   "customManagers": [
     {
       "customType": "regex",
-      "fileMatch": ["(\\.|/)Dockerfile$"],
+      "fileMatch": [
+        "(\\.|/)Dockerfile$"
+      ],
       "matchStrings": [
         "datasource=(?<datasource>.*?) depName=(?<depName>.*?)( versioning=(?<versioning>.*?))?\\sENV .*?_VERSION=(?<currentValue>.*)\\s"
       ]
@@ -16,25 +18,57 @@
   ],
   "packageRules": [
     {
-      "matchDatasources": ["docker"],
-      "matchUpdateTypes": ["digest"],
+      "matchDatasources": [
+        "docker"
+      ],
+      "matchUpdateTypes": [
+        "digest"
+      ],
       "automerge": true,
       "requiredStatusChecks": null
     },
     {
-      "matchDatasources": ["docker"],
-      "matchPackageNames": ["netboxcommunity/netbox"],
-      "matchUpdateTypes": ["patch"],
+      "matchDatasources": [
+        "docker"
+      ],
+      "matchPackageNames": [
+        "netboxcommunity/netbox",
+        "docker",
+        "quay.io/helmpack/chart-testing"
+      ],
+      "matchUpdateTypes": [
+        "patch"
+      ],
       "automerge": true,
       "requiredStatusChecks": null
     },
     {
-      "matchPackageNames": ["jupyter/r-notebook"],
+      "matchDatasources": [
+        "github-releases"
+      ],
+      "matchPackageNames": [
+        "mikefarah/yq",
+        "fsaintjacques/semver-tool"
+      ],
+      "matchUpdateTypes": [
+        "patch"
+      ],
+      "automerge": true,
+      "requiredStatusChecks": null
+    },
+    {
+      "matchPackageNames": [
+        "jupyter/r-notebook"
+      ],
       "versioning": "regex:^notebook-?(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)?$"
     },
     {
-      "matchDatasources": ["docker"],
-      "matchPackageNames": ["quay.io/jupyter/**"],
+      "matchDatasources": [
+        "docker"
+      ],
+      "matchPackageNames": [
+        "quay.io/jupyter/**"
+      ],
       "versioning": "regex:^(?<compatibility>.*?)python-(?<major>\\d+)\\.(?<minor>\\d+)\\.(?<patch>\\d+)$"
     }
   ]
