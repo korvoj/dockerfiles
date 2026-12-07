@@ -1,4 +1,4 @@
-FROM quay.io/jupyter/pytorch-notebook:x86_64-cuda12-python-3.13.18@sha256:3c092b22a9b70398d44130f5211bca17c9d77d4b8ff5cf541dac3d74494ecab9
+FROM quay.io/jupyter/pytorch-notebook:x86_64-cuda12-python-3.14.10@sha256:e17eb939847a8a06b371c8f7390ac6a71f84d10adb16cde04ddb32b2ec8d3824
 LABEL IMAGE_NAME="pytorch-notebook"
 
 # renovate: datasource=pypi depName=nbgitpuller versioning=pep440
