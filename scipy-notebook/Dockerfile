@@ -1,4 +1,4 @@
-FROM quay.io/jupyter/scipy-notebook:python-3.13.18@sha256:930631cbbdacb3e7e1dea72a28f20f694e641475534ebdf4a16964b62fcd562c
+FROM quay.io/jupyter/scipy-notebook:python-3.14.11@sha256:b3c10962478a8f68171b20580828397181f4a3f8fae945d5c94f9f1eb9ac1b01
 LABEL IMAGE_NAME="scipy-notebook"
 
 # renovate: datasource=pypi depName=nbgitpuller versioning=pep440
