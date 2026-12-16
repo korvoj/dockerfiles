@@ -1,4 +1,4 @@
-FROM docker:29.10.2@sha256:ff6bd2b68a433ad63bb88db1db2087d0e6d1a5a913b3ca42dfe3cb3bd6475881
+FROM docker:29.10.2@sha256:13e787938caa6db4659ffe840640dddf1c406e2cff139d315df75c3407345ca5
 LABEL IMAGE_NAME="docker-git"
 
 RUN apk update \
