@@ -1,4 +1,4 @@
-FROM jnorwood/helm-docs:v1.15.0@sha256:b9d2f88fd69c5e21b2b1284b951cf72dec6ff4e0230e44ca8cfe7b2b850d9361
+FROM jnorwood/helm-docs:v1.16.0@sha256:298b12249619de580f64501e804928411c36df0de43e62f58ffcfa3ef5068229
 LABEL IMAGE_NAME="helm-docs"
 
 RUN apk --no-cache add git
