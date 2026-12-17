@@ -1,4 +1,4 @@
-FROM docker.io/library/telegraf:1.40-alpine@sha256:cf86d98a43dc341ef551f0ed9e7d0e77363ef8be1de2fb6de4fb4103fb415da1
+FROM docker.io/library/telegraf:1.41-alpine@sha256:f25ea28084d19bf15374caa21efbe165c2a14f0916ccc09a61fc7a1889311c25
 LABEL IMAGE_NAME="telegraf"
 
 RUN apk add --no-cache python3 py3-pip
