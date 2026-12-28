@@ -1,4 +1,4 @@
-FROM quay.io/jupyter/datascience-notebook:python-3.14.11@sha256:5216a397ecb1854ec7c585f80a605224d1783ee974c0eca4c8f11ed8f5c049f4
+FROM quay.io/jupyter/datascience-notebook:python-3.14.11@sha256:16cb77f283421adbb57dde3f9b5ab9a19ebead62812c23500dba3699ac7fa167
 LABEL IMAGE_NAME="datascience-notebook"
 
 # renovate: datasource=pypi depName=nbgitpuller versioning=pep440
