@@ -1,4 +1,4 @@
-FROM quay.io/jupyter/tensorflow-notebook:x86_64-cuda-python-3.14.7@sha256:783065bb2e872a957c6cb3184fc50b2690074bbb4296b1bb2562b099d6386a52
+FROM quay.io/jupyter/tensorflow-notebook:x86_64-cuda-python-3.14.7@sha256:4cb74f1a23438fd223d9e9d8655850516cfe8911de0ea5c932c6bd74f479fe8e
 LABEL IMAGE_NAME="tensorflow-notebook"
 
 # renovate: datasource=pypi depName=nbgitpuller versioning=pep440
